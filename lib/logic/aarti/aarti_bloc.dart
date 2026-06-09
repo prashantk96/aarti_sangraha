@@ -15,7 +15,7 @@ class AartiBloc extends Bloc<AartiEvent, AartiState> {
 
   Future<void> _load(LoadAartis event, Emitter<AartiState> emit) async {
     emit(AartiLoading());
-
+    //
     try {
       final aartis = await repository.getAartis();
 
